@@ -1,0 +1,28 @@
+{
+  "name": "data_handling",
+  "version": "1.0.0",
+  "description": "nothing ",
+  "main": "routes.ts",
+  "type": "module",
+  "scripts": {
+    "test": "run baby run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ASHISHTOMER0817/data-handling.git"
+  },
+  "author": "ashish",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ASHISHTOMER0817/data-handling/issues"
+  },
+  "homepage": "https://github.com/ASHISHTOMER0817/data-handling#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0"
+  }
+}
